@@ -1,6 +1,6 @@
 # Projektas "Glim"
 
-Tai internetinė platforma, padedanti supaprastinti kasdienį socialinių tinklų naudojimą ir paversti praleidžiamą laiką prasmingiau.
+Tai internetinė platforma, kurios tikslas padėti supaprastinti kasdienį socialinių tinklų naudojimą ir prasmingiau praleisti laiką naršant.
 
 ---
 
